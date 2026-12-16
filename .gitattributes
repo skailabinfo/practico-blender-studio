@@ -1,0 +1,6 @@
+* text=auto eol=lf
+/.agents/skills/** -text
+*.jpg binary
+*.mp4 binary
+*.blend binary
+*.png binary
